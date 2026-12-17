@@ -1,0 +1,20 @@
+{
+  "jack": {
+    "street": "123 Street St.",
+    "city": "Sometown",
+    "zipcode": "43215",
+    "state": "state1"
+  },
+  "jill": {
+    "street": "234 Other St",
+    "city": "Townville",
+    "zipcode": "32145",
+    "state": "state2"
+  },
+  "alex": {
+    "street": "100 Main Street",
+    "city": "Dallas",
+    "zipcode": "75001",
+    "state": "TX"
+  }
+}

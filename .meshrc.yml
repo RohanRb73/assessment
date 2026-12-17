@@ -1,0 +1,21 @@
+sources:
+  - name: NASA
+    handler:
+      jsonSchema:
+        endpoint: https://api.nasa.gov/neo/rest/v1
+        operations:
+          - type: Query
+            field: neoFeed
+            method: GET
+            path: /feed?start_date={args.startDate}&end_date={args.endDate}&api_key=DEMO_KEY
+            responseSchema:
+              title: NasaFeed
+              type: object
+              properties:
+                element_count:
+                  type: integer
+                near_earth_objects:
+                  type: object
+                  additionalProperties: true
+documents:
+  - ./src/nasa.graphql
